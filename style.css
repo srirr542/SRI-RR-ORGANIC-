@@ -943,13 +943,13 @@ body {
 .health-card:nth-child(9) .health-badge {
   background-color: #e6c5d7 !important;
   color: #6b284c !important;
-}/* Health Section - பின்னணி கலர் */
+}/* Health Section - */
 .health-section {
   background: linear-gradient(135deg, #fffdf7 0%, #f1f8f4 100%) !important;
   border: 2px solid #d4e6da !important;
 }
 
-/* எல்லா கார்டுகளுக்கும் பொதுவான மென்மையான நிழல் */
+/*  */
 .health-card {
   border-radius: 16px !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
