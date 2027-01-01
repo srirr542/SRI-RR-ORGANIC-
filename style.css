@@ -586,7 +586,7 @@ img { max-width: 100%; }
   padding: 16px;
   transition: transform 0.3s ease;
 }
-
+ 
 .sri-footer-card:hover { transform: translateY(-4px); }
 
 .sri-footer-card h3 { margin: 0 0 8px; color: var(--gold-soft); }
