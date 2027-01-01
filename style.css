@@ -580,7 +580,7 @@ img { max-width: 100%; }
 }
 
 .sri-footer-card {
-  background: linear-gradient(160deg, rgba(255, 213, 79, 0.22), rgba(255, 255, 255, 0.08));
+  background: linear-gradient(160deg gba(255, 213, 79, 0.22).rgba(255, 255, 255, 0.08));
   border: 2px solid var(--gold);
   border-radius: 16px;
   padding: 16px;
