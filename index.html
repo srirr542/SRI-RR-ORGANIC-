@@ -1,124 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sri RR Organic - Natural & Herbal Care</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri RR Organic — Herbal Care</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <!-- ===== HEADER / NAVIGATION ===== -->
   <header class="site-header">
-    <div class="logo">Sri RR <em>Organic</em></div>
-    <nav class="nav-bar">
-      <button type="button" class="nav-btn btn-home active" onclick="openPage('home', this)">Home</button>
-      <button type="button" class="nav-btn btn-about" onclick="openPage('about', this)">About</button>
-      <button type="button" class="nav-btn btn-products" onclick="openPage('products', this)">Products</button>
-      <button type="button" class="nav-btn btn-health" onclick="openPage('health', this)">Health</button>
-      <button type="button" class="nav-btn btn-enquiry" onclick="openPage('enquiry', this)">Enquiry</button>
-      <button type="button" class="nav-btn btn-contact" onclick="openPage('contact', this)">Contact</button>
+    <div class="logo">
+      <img src="SRR.png" alt="Sri RR Organic Logo" />
+      <span>Sri RR Organic</span>
+    </div>
+    <nav class="nav">
+      <button type="button" class="nav-btn active" data-page="home" onclick="showPage('home')">Home</button>
+      <button type="button" class="nav-btn" data-page="about" onclick="showPage('about')">About</button>
+      <button type="button" class="nav-btn" data-page="products" onclick="showPage('products')">Products</button>
+      <button type="button" class="nav-btn" data-page="health" onclick="showPage('health')">Health</button>
+      <button type="button" class="nav-btn" data-page="enquiry" onclick="showPage('enquiry')">Enquiry</button>
+      <button type="button" class="nav-btn" data-page="contact" onclick="showPage('contact')">Contact</button>
     </nav>
   </header>
 
-  <main class="main-container">
-    <section id="home" class="page active">
-      <div class="hero">
-        <span class="hero-badge">100% Natural &amp; Herbal</span>
-        <div class="hero-text">
-          <span class="script">Pure &amp; Herbal</span>
-          <h1>Natural Care for <i>Everyday</i> Living</h1>
-          <p>Our Dedication to Your Well-Being. Handcrafted herbal soaps, creams, oils, and wellness essentials from Dharmapuri.</p>
-          <button type="button" class="gold-btn" onclick="openPageById('products')">Explore Products</button>
+  <main class="container">
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="page active hero-box">
+
+      <img src="SRR.png" alt="Corner Logo" class="page-corner-logo" />
+
+      <div class="hero-top-bar">
+        <p class="hero-kicker">100% Natural &amp; Herbal</p>
+        <div class="hero-badges-corner">
+          <span class="hero-badge pure">Pure &amp; Herbal</span>
         </div>
-        <img src="SRR.png" alt="Sri RR Organic">
+      </div>
+
+      <div>
+        <h1 class="jump-text">Natural Care for Everyday Living</h1>
+        <p class="hero-sub">Handcrafted herbal soaps, creams, oils, and wellness essentials from Dharmapuri.</p>
+        <button type="button" class="hero-cta" onclick="showPage('products')">Explore Products</button>
+      </div>
+      <div class="rr-z-wrap">
+        <div class="rr-z-item soap"><b>Kuppaimeni Soap</b>Herbal cleansing care</div>
+        <div class="rr-z-item oil"><b>Hair Oil</b>Nourishing botanical oil</div>
+        <div class="rr-z-item cream"><b>Manjistha Face Cream</b>Soothing herbal cream</div>
+      </div>
+        </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="page story-box">
+      <img src="SRR.png" alt="Corner Logo" class="page-corner-logo" />
+      <h2 class="jump-text">Our Story</h2>
+      <p>At Sri R&amp;R Organic, we bring the goodness of nature to your family with our organic creams, gels, de-tan powder face packs, handmade-style soaps, lip balms, shampoos, hair oils, and wellness products.</p>
+      <p>Our journey began with one simple purpose: to bring nature's goodness to every home in Dharmapuri and beyond.</p>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section id="products" class="page products-section">
+      <img src="SRR.png" alt="Corner Logo" class="page-corner-logo" />
+
+      <div class="products-box">
+        <h1 class="products-heading jump-text">Our Products</h1>
+
+        <div class="product-names-grid">
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Brightness Cream</summary>
+            <div class="pd-info">
+              <img src="brightness-cream.png" alt="Brightness Cream" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 599/-</p>
+              <p><b>Use:</b> Weekly / daily skin care</p>
+              <p><b>Benefit:</b> Skin brightness</p>
+              <p><b>Offer:</b> Organic soap 1 free</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Brightness%20Cream%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Face Cream</summary>
+            <div class="pd-info">
+              <img src="moisturizer.png" alt="Face Cream" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 599/-</p>
+              <p><b>Use:</b> Daily herbal care</p>
+              <p><b>Benefit:</b> Pure &amp; gentle</p>
+              <p><b>Offer:</b> 1 Avocado soap free (value Rs.180/-)</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Face%20Cream%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Hair Oil</summary>
+            <div class="pd-info">
+              <img src="hairoil.png" alt="Hair Oil" />
+              <p><b>Quantity:</b> 200ml</p>
+              <p><b>MRP:</b> Rs. 380/-</p>
+              <p><b>Use:</b> Hair &amp; scalp care</p>
+              <p><b>Benefit:</b> Scalp &amp; root nourishment</p>
+              <p><b>Offer:</b> 10% Discount</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Hair%20Oil%20(200ml)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Manjistha &amp; Sangoopoo Gel</summary>
+            <div class="pd-info">
+              <img src="manjista-sangopoogel.png" alt="Manjistha &amp; Sangoopoo Gel" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 400/-</p>
+              <p><b>Use:</b> Herbal gel</p>
+              <p><b>Benefit:</b> Skin glow care</p>
+              <p><b>Offer:</b> 10% Discount</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Manjistha%20Gel%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Pore Lotion</summary>
+            <div class="pd-info">
+              <img src="pore-lotion.png" alt="Pore Lotion" />
+              <p><b>Quantity:</b> 100ml</p>
+              <p><b>MRP:</b> Rs. 450/-</p>
+              <p><b>Use:</b> Daily care</p>
+              <p><b>Benefit:</b> Smooth finish</p>
+              <p><b>Offer:</b> 1 Aloe Vera Gel free (value Rs.180/-)</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Pore%20Lotion%20(100ml)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Lip Balm</summary>
+            <div class="pd-info">
+              <img src="lip balm.png" alt="Lip Balm" />
+              <p><b>Quantity:</b> 8g</p>
+              <p><b>MRP:</b> Rs. 180/-</p>
+              <p><b>Use:</b> Lip care</p>
+              <p><b>Benefit:</b> Soft lip moisture</p>
+              <p><b>Offer:</b> 1+1</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Lip%20Balm%20(8g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Avocado Night Cream</summary>
+            <div class="pd-info">
+              <img src="avocadonightcream.png" alt="Avocado Night Cream" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 499/-</p>
+              <p><b>Use:</b> Night care</p>
+              <p><b>Benefit:</b> Deep hydration</p>
+              <p><b>Offer:</b> 1 Avocado soap free (value Rs.180/-)</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Avocado%20Night%20Cream%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Jaathikai Organic Soap</summary>
+            <div class="pd-info">
+              <img src="jathikai-soap.png" alt="Jaathikai Organic Soap" />
+              <p><b>Quantity:</b> 110g</p>
+              <p><b>MRP:</b> Rs. 150/-</p>
+              <p><b>Use:</b> Bathing care</p>
+              <p><b>Benefit:</b> MSME handcrafted</p>
+              <p><b>Offer:</b> 10% Discount</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Jaathikai%20Soap%20(110g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Under-Arm Cream</summary>
+            <div class="pd-info">
+              <img src="under-armcream.png" alt="Under-Arm Cream" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 350/-</p>
+              <p><b>Use:</b> Targeted care</p>
+              <p><b>Benefit:</b> Mild formula</p>
+              <p><b>Offer:</b> 1 D-Tan soap free (value Rs.180/-)</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Under-Arm%20Cream%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Anti-Ageing Serum</summary>
+            <div class="pd-info">
+              <img src="Anti-Ageing-Serum.png" alt="Anti-Ageing Serum" />
+              <p><b>Quantity:</b> 30ml</p>
+              <p><b>MRP:</b> Rs. 490/-</p>
+              <p><b>Use:</b> Skin serum</p>
+              <p><b>Benefit:</b> Radiance boost</p>
+              <p><b>Offer:</b> 1 organic soap free (value Rs.150/-)</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Anti-Ageing%20Serum%20(30ml)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Cracked Heel Cream</summary>
+            <div class="pd-info">
+              <img src="cracked-heel-cream.png" alt="Cracked Heel Cream" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 350/-</p>
+              <p><b>Use:</b> Foot care</p>
+              <p><b>Benefit:</b> Soft heels</p>
+              <p><b>Offer:</b> 1 Lip Balm free (value Rs.180/-)</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Cracked%20Heel%20Cream%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+          <details class="pd-item">
+            <summary class="pd-name-box">Warts Removal Gel</summary>
+            <div class="pd-info">
+              <img src="warts removal gel.png" alt="Warts Removal Gel" />
+              <p><b>Quantity:</b> 50g</p>
+              <p><b>MRP:</b> Rs. 380/-</p>
+              <p><b>Use:</b> Special care</p>
+              <p><b>Benefit:</b> Targeted herbal pack</p>
+              <p><b>Offer:</b> 10% Discount</p>
+              <a class="buy-now-btn" href="https://wa.me/917200284576?text=Order%20Warts%20Removal%20Gel%20(50g)" target="_blank" rel="noreferrer">BUY NOW</a>
+            </div>
+          </details>
+
+        </div>
       </div>
     </section>
 
-    <section id="about" class="page">
-      <h1 class="section-title">Our Story</h1>
-      <div class="story">
-        <p>
-          At <strong>Sri RR Organic</strong>, we bring the goodness of nature to your family with
-          our organic creams, gels, de-tan powder face packs, handmade-style soaps,
-          lip balms, shampoos, aloe vera gel, hair oils and wellness products for healthy everyday living.
-        </p>
-        <div class="mission-highlight">
-          <p>Our journey began with one simple purpose: to bring nature's goodness to every home, so that people can live healthy, happy and prosperous lives.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="products" class="page">
-      <img class="pd-logo" src="SRR.png" alt="Sri RR Organic">
-      <h1 class="section-title">Our Products</h1>
-      <div class="pd-grid" id="pdGrid"></div>
-    </section>
-
+    <!-- ===== HEALTH ===== -->
     <section id="health" class="page">
-      <h1 class="section-title">Health &amp; Organic Care Tips</h1>
+      <img src="SRR.png" alt="Corner Logo" class="page-corner-logo" />
+      <h1 class="section-title jump-text">Health &amp; Organic Care Tips</h1>
+
       <div class="health-grid">
-        <details class="health-card">
+        <details class="health-card" open>
           <summary>Nutrition: Eat Colorful Greens</summary>
-          <div class="card-body"><p>Include leafy vegetables, seasonal fruits, nuts, and omega-rich foods in daily meals.</p></div>
+          <div class="card-body">
+            <p>Include leafy vegetables, seasonal fruits, and balanced meals daily.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Hair &amp; Scalp: Oil Massage Weekly</summary>
-          <div class="card-body"><p>Gently massage herbal oil into the scalp once or twice a week to support root strength.</p></div>
+          <div class="card-body">
+            <p>Gently massage herbal oil into the scalp before washing.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Hydration: Drink Water</summary>
-          <div class="card-body"><p>Sip water regularly throughout the day to maintain skin elasticity.</p></div>
+          <div class="card-body">
+            <p>Sip water regularly throughout the day to stay hydrated.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Fitness: Move Daily</summary>
-          <div class="card-body"><p>Walk, stretch, or do light yoga for 20-30 minutes to boost blood circulation.</p></div>
+          <div class="card-body">
+            <p>Walk, stretch, or do light yoga for at least 20–30 minutes.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Recovery: Sleep Well</summary>
-          <div class="card-body"><p>Most adults need 7-8 hours of quality rest for natural skin and cellular repair.</p></div>
+          <div class="card-body">
+            <p>Most adults need 7–8 hours of restful sleep every night.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Safety First: Patch Test First</summary>
-          <div class="card-body"><p>Apply a small amount of any new soap, serum, or cream on the inner wrist for 24 hours.</p></div>
+          <div class="card-body">
+            <p>Apply a small amount of any new product on a small skin area first.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Skin Care: Gentle Cleansing</summary>
-          <div class="card-body"><p>Wash twice daily with lukewarm water and mild herbal cleansers; avoid harsh scrubbing.</p></div>
+          <div class="card-body">
+            <p>Wash twice daily with lukewarm water and a mild cleanser.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Sun Care: Protect From UV</summary>
-          <div class="card-body"><p>Limit direct midday sun exposure and wear hats or protective clothing outdoors.</p></div>
+          <div class="card-body">
+            <p>Limit direct midday sun exposure and use protective clothing.</p>
+          </div>
         </details>
-        <details class="health-card">
+
+        <details class="health-card" open>
           <summary>Foot Care: Moisturize Heels</summary>
-          <div class="card-body"><p>Apply Cracked Heel Cream nightly after washing your feet for soft and smooth heels.</p></div>
+          <div class="card-body">
+            <p>Apply Cracked Heel Cream nightly and wear clean cotton socks if needed.</p>
+          </div>
         </details>
       </div>
-      <div class="health-note">
-        General wellness tips only. Consult a qualified doctor or dermatologist for medical conditions or persistent reactions.
-      </div>
+
+      <p class="health-note">General wellness tips only. Consult a qualified doctor or dermatologist for medical conditions.</p>
     </section>
 
-    <section id="enquiry" class="page">
-      <h1 class="section-title">Enquiry / Order Form</h1>
+    <!-- ===== ENQUIRY ===== -->
+    <section id="enquiry" class="page enquiry-box">
+      <img src="SRR.png" alt="Corner Logo" class="page-corner-logo" />
+      <h1 class="section-title jump-text">Enquiry</h1>
+
       <div class="enq-form-box">
-        <form id="enquiryForm" onsubmit="sendToWhatsApp(event)">
-          <table>
+        <form id="enquiryForm" onsubmit="sendEnquiry(event)">
+          <table class="form-table">
             <tr>
               <td><label for="name">Name</label></td>
-              <td><input type="text" id="name" required></td>
+              <td><input type="text" id="name" required /></td>
             </tr>
             <tr>
               <td><label for="age">Age</label></td>
-              <td><input type="number" id="age" min="1" max="120" required></td>
+              <td><input type="number" id="age" min="1" max="120" required /></td>
             </tr>
             <tr>
               <td><label for="phone">Phone</label></td>
-              <td><input type="tel" id="phone" pattern="[0-9]{10}" maxlength="10" placeholder="10 digit number" required></td>
+              <td><input type="tel" id="phone" pattern="[0-9]{10}" maxlength="10" placeholder="10 digit number" required /></td>
             </tr>
             <tr>
               <td><label for="email">Mail ID</label></td>
-              <td><input type="email" id="email" required></td>
+              <td><input type="email" id="email" required /></td>
             </tr>
             <tr>
               <td><label for="category">Category</label></td>
@@ -157,7 +361,7 @@
             </tr>
             <tr>
               <td><label for="qty">Quantity</label></td>
-              <td><input type="number" id="qty" min="1" value="1" required></td>
+              <td><input type="number" id="qty" min="1" value="1" required /></td>
             </tr>
             <tr>
               <td><label for="message">Enquiry Message</label></td>
@@ -174,8 +378,10 @@
       </div>
     </section>
 
-    <section id="contact" class="page">
-      <h1 class="section-title">Contact Us</h1>
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="page contact-box">
+      <img src="SRR.png" alt="Corner Logo" class="page-corner-logo" />
+      <h1 class="section-title jump-text">Contact Us</h1>
       <div class="contact-grid">
         <div class="contact-card card-phone">
           <h3>Phone</h3>
@@ -191,167 +397,81 @@
         </div>
         <div class="contact-card card-timing">
           <h3>Timing</h3>
-          <p>9.00 AM TO 9.00 PM</p>
+          <p>9.00 AM to 9.00 PM</p>
         </div>
       </div>
     </section>
+
   </main>
+   
 
-  <div class="pd-modal" id="pdModal" onclick="if (event.target === this) pdClose()">
-    <div class="pd-content">
-      <button type="button" class="pd-close" onclick="pdClose()">&times;</button>
-      <img id="pdImg" src="" alt="">
-      <h2 id="pdName"></h2>
-      <div id="pdDetails"></div>
-      <br>
-      <button type="button" class="gold-btn" onclick="pdClose(); openPageById('enquiry');">Order on WhatsApp</button>
+  <!-- Floating WhatsApp button -->
+  <a class="whatsapp-float" href="https://wa.me/917200284576" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="sri-footer">
+    <div class="sri-footer-grid">
+      <div class="sri-footer-card">
+        <h3>Sri R&amp;R Organic</h3>
+        <p>MSME Registered &bull; Dharmapuri, Tamil Nadu</p>
+      </div>
+      <div class="sri-footer-card">
+        <h3>Quick Links</h3>
+        <p><a href="#" onclick="showPage('products'); return false;">Products</a> &bull; <a href="#" onclick="showPage('enquiry'); return false;">Enquiry</a></p>
+        <p><a href="#" onclick="showPage('health'); return false;">Health Tips</a> &bull; <a href="#" onclick="showPage('contact'); return false;">Contact</a></p>
+      </div>
+      <div class="sri-footer-card">
+        <h3>Reach Us</h3>
+        <p>+91 7200284576</p>
+        <p>9.00 AM to 9.00 PM</p>
+      </div>
     </div>
-  </div>
-
-  <a href="https://wa.me/917200284576" target="_blank" rel="noopener noreferrer" class="fixed-wa-btn">WhatsApp Us</a>
-
-  <section class="sri-highlights" aria-label="Herbal Highlights">
-  
-    <article class="sri-box sri-box-green">
-            <h3>Kuppaimeni Soap</h3>
-      <p>Herbal cleansing care for clear, calm skin.</p>
-    </article>
-
-    <article class="sri-box sri-box-gold">
-      <h3>Hair Oil</h3>
-      <p>Nourishing botanical oil for strength and shine.</p>
-    </article>
-
-    <article class="sri-box sri-box-maroon">
-            <h3>Manjistha Face Cream</h3>
-      <p>Soothing herbal cream for natural radiance.</p>
-    </article>
-
-</section>
-
-<footer class="sri-footer">
-  <div class="sri-footer-grid">
-    <div class="sri-footer-card">
-      <h3>Sri R&amp;R Organic</h3>
-      <p>MSME Registered &bull; Dharmapuri, Tamil Nadu</p>
-    </div>
-
-    <div class="sri-footer-card">
-      <h3>Featured Range</h3>
-      <p>Kuppaimeni Soap, Hair Oil &amp; Manjistha Face Cream</p>
-      <p>Serums, Warts Care &amp; Lip Balms</p>
-    </div>
-
-    <div class="sri-footer-card">
-      <h3>Connect</h3>
-      <p>&copy; 2026 Sri RR Organic. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+  </footer>
 
   <script>
-    function openPage(pageId, btnElement) {
-      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-
-      document.getElementById(pageId).classList.add('active');
-      if (btnElement) btnElement.classList.add('active');
+    // Show one page at a time, and highlight its nav button
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(function (p) {
+        p.classList.toggle('active', p.id === id);
+      });
+      document.querySelectorAll('.nav-btn').forEach(function (b) {
+        b.classList.toggle('active', b.dataset.page === id);
+      });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function openPageById(pageId) {
-      const btn = document.querySelector('.btn-' + pageId);
-      openPage(pageId, btn);
-    }
-
-    const PRODUCTS = [
-      { name: "Brightness Cream", img: "brightness-cream.png", qty: "50g", mrp: "599", use: "Weekly skin care", benefit: "Leaves skin feeling fresh", offer: "Organic soap 1 free (value Rs.150/-)" },
-      { name: "Face Cream", img: "moisturizer.png", qty: "50g", mrp: "599", use: "Daily face moisturising", benefit: "Soft & hydrated skin", offer: "Organic soap 1 free (value Rs.150/-)" },
-      { name: "Hair Oil", img: "hairoil.png", qty: "200ml", mrp: "380", use: "Scalp and hair massage", benefit: "Conditions dry hair", offer: "" },
-      { name: "Manjistha & Sangoopoo Gel", img: "manjista-sangopoogel.png", qty: "50g", mrp: "400", use: "Helps reduce the appearance of dark spots.", benefit: "Even skin tone", offer: "" },
-      { name: "Pore Lotion", img: "pore-lotion.png", qty: "100ml", mrp: "350", use: "Minimise the appearance of enlarged pores.", benefit: "Pore care, refined skin texture.", offer: "Organic lip balm 1 free (value Rs.180/-)" },
-      { name: "Lip Balm", img: "lip balm.png", qty: "8g", mrp: "180", use: "Helps moisturise dry and chapped lips.", benefit: "Smooth & healthy lips.", offer: "" },
-      { name: "Avocado Night Cream", img: "avocadonightcream.png", qty: "50g", mrp: "499", use: "Helps nourish and hydrate the skin.", benefit: "Overnight nourishment.", offer: "Organic soap 1 free (value Rs.150/-)" },
-      { name: "Jaathikai Organic Soap", img: "jathikai-soap.png", qty: "110g", mrp: "150", use: "Helps remove dirt and impurities.", benefit: "Natural cleansing.", offer: "Buy 3, take 1 free organic soap (value Rs.150/-)" },
-      { name: "Under-Arm Cream", img: "under-armcream.png", qty: "50g", mrp: "350", use: "Helps reduce the appearance of dark underarms.", benefit: "Helps brighten dark underarms and improve uneven skin tone.", offer: "Organic D-Tan soap 1 free (value Rs.150/-)" },
-      { name: "Anti-Ageing Serum", img: "Anti-Ageing-Serum.png", qty: "100ml", mrp: "350", use: "Apply a few drops to clean, dry skin.", benefit: "Improves skin texture and smoothness.", offer: "Organic soap 1 free (value Rs.150/-)" },
-      { name: "Cracked Heel Cream", img: "cracked-heel-cream.png", qty: "50g", mrp: "350", use: "Helps moisturise dry and cracked heels.", benefit: "Rough skin softening.", offer: "Organic lip balm 1 free (value Rs.180/-)" },
-      { name: "Warts Removal Gel", img: "warts removal gel.png", qty: "", mrp: "380", use: "Helps remove unwanted warts.", benefit: "Targeted wart care.", offer: "" }
-    ];
-
-    const cardColors = [
-      { bg: "#fde2e4", border: "#e74c3c", text: "#78281f" },
-      { bg: "#e2f0cb", border: "#27ae60", text: "#145a32" },
-      { bg: "#cfe8ff", border: "#2980b9", text: "#1b4f72" },
-      { bg: "#fff1c1", border: "#f39c12", text: "#7d6608" },
-      { bg: "#e8d8f8", border: "#8e44ad", text: "#4a235a" },
-      { bg: "#d4f1f4", border: "#16a085", text: "#0e6251" }
-    ];
-
-    const pdGrid = document.getElementById("pdGrid");
-    PRODUCTS.forEach((p, i) => {
-      const c = cardColors[i % cardColors.length];
-      const box = document.createElement("div");
-      box.className = "pd-box";
-      box.style.background = c.bg;
-      box.style.borderColor = c.border;
-      box.style.color = c.text;
-      box.textContent = p.name;
-      box.addEventListener("click", () => pdOpen(i));
-      pdGrid.appendChild(box);
+    // Split headings into letters so each letter can jump on hover
+    document.querySelectorAll('.jump-text').forEach(function (el) {
+      var text = el.textContent;
+      el.textContent = '';
+      Array.from(text).forEach(function (ch) {
+        var s = document.createElement('span');
+        s.className = 'ch';
+        s.textContent = ch === ' ' ? '\u00a0' : ch;
+        el.appendChild(s);
+      });
     });
 
-    function pdOpen(i) {
-      const p = PRODUCTS[i];
-      const c = cardColors[i % cardColors.length];
-      const modalContent = document.querySelector("#pdModal .pd-content");
-      modalContent.style.background = c.bg;
-      modalContent.style.borderColor = c.border;
-
-      document.getElementById("pdImg").src = p.img;
-      document.getElementById("pdImg").alt = p.name;
-      document.getElementById("pdName").textContent = p.name;
-
-      const rows = [];
-      if (p.qty) rows.push(["Quantity", p.qty]);
-      if (p.mrp) rows.push(["MRP", "Rs." + p.mrp + "/-"]);
-      if (p.use) rows.push(["Use", p.use]);
-      if (p.benefit) rows.push(["Benefits", p.benefit]);
-      if (p.offer) rows.push(["Special Offer", p.offer]);
-
-      document.getElementById("pdDetails").innerHTML =
-        rows.map(r => "<p><b>" + r[0] + ":</b> " + r[1] + "</p>").join("");
-      document.getElementById("pdModal").classList.add("open");
-    }
-
-    function pdClose() {
-      document.getElementById("pdModal").classList.remove("open");
-    }
-
-    function sendToWhatsApp(event) {
-      event.preventDefault();
-      const name = document.getElementById("name").value;
-      const age = document.getElementById("age").value;
-      const phone = document.getElementById("phone").value;
-      const email = document.getElementById("email").value;
-      const category = document.getElementById("category").value;
-      const product = document.getElementById("product").value;
-      const qty = document.getElementById("qty").value;
-      const message = document.getElementById("message").value;
-
-      const whatsappText =
-        "Sri RR Organic - New Enquiry%0A" +
-        "Name: " + encodeURIComponent(name) + "%0A" +
-        "Age: " + encodeURIComponent(age) + "%0A" +
-        "Phone: " + encodeURIComponent(phone) + "%0A" +
-        "Email: " + encodeURIComponent(email) + "%0A" +
-        "Category: " + encodeURIComponent(category) + "%0A" +
-        "Product: " + encodeURIComponent(product) + "%0A" +
-        "Quantity: " + encodeURIComponent(qty) + "%0A" +
-        "Message: " + encodeURIComponent(message);
-
-      window.open("https://wa.me/917200284576?text=" + whatsappText, "_blank");
+    // Enquiry form: build a message and open WhatsApp with it
+    function sendEnquiry(e) {
+      e.preventDefault();
+      function val(id) { return document.getElementById(id).value.trim(); }
+      var msg = [
+        'Enquiry - Sri R&R Organic',
+        'Name: ' + val('name'),
+        'Age: ' + val('age'),
+        'Phone: ' + val('phone'),
+        'Mail: ' + val('email'),
+        'Category: ' + val('category'),
+        'Product: ' + val('product'),
+        'Quantity: ' + val('qty'),
+        'Message: ' + (val('message') || '-')
+      ].join('\n');
+      window.open('https://wa.me/917200284576?text=' + encodeURIComponent(msg), '_blank');
     }
   </script>
+
 </body>
 </html>
